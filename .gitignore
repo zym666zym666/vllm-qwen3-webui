@@ -1,0 +1,36 @@
+# 模型权重 - 体积过大，从 ModelScope 下载
+models/
+
+# 用户数据 - 包含聊天历史和数据库
+open-webui-data/
+
+# 密钥文件
+.webui_secret_key
+*.key
+*.secret
+
+# 平台配置
+.autodl/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 系统缓存
+.cache/
+*.log
+
+# 回收站
+.Trash-*
+
+# 临时文件
+*.tmp
+*.swp
+*~
+
+# 环境变量文件（可能包含密钥）
+.env
+.env.local
